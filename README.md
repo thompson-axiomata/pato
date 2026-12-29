@@ -9,6 +9,8 @@
 
 See http://obofoundry.org/ontology/pato.html
 
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 # Editors guide
 
 See the editors guide in [src/ontology](src/ontology)
